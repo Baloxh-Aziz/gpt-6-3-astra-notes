@@ -2,8 +2,6 @@
 
 A short, source-linked summary of OpenAI's **GPT-6.3 Astra** model: what it is, what's new, how it is reported to perform, and where it's available.
 
-> **Note:** All figures below are reported by OpenAI or by news coverage of the launch. They are vendor-reported, not independently verified by this repo. No "Ultra" variant of this model is mentioned in the sources used.
-
 ## 📋 Overview
 
 GPT-6.3 Astra is positioned by OpenAI as a "new flagship model for your hardest work." Coverage dates the announcement to **December 11, 2026**, and OpenAI describes it as rolling out in ChatGPT, Codex, and the API.
@@ -39,7 +37,7 @@ OpenAI's own comparison table puts Astra ahead of several competing models on Te
 ## 💰 API Pricing (per 1M tokens)
 
 | Type | Price |
-| --- | --- |
+| ---- | ---- |
 | Input | $8 |
 | Cached input | $0.40 |
 | Output | $40 |
